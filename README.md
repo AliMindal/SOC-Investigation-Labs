@@ -25,13 +25,14 @@ The focus is on security incident investigation, threat detection, evidence anal
 - Incident Investigation and Response
 - Threat Hunting
 
+
 ## Investigation Portfolio
 
-| Project | Status |
-|---|---|
-| 01 - Phishing Investigation | Planned |
-| 02 - XDR Incident Investigation | Planned |
-| 03 - Identity Risk Investigation | Planned |
+| Project | Skills Demonstrated | Status |
+|---|---|---|
+| [01 - Phishing Investigation](01-Phishing-Investigation/README.md) | Email triage, SPF/DKIM/DMARC analysis, incident scoping, remediation planning | Completed (Simulation) |
+| 02 - XDR Incident Investigation | Alert correlation, incident investigation | Planned |
+| 03 - Identity Risk Investigation | Identity threat analysis, suspicious sign-ins | Planned |
 
 ## Investigation Methodology
 
